@@ -30,13 +30,83 @@
 <main>
 
 <section class="page-header">
+     <div class="section-inner">
+        <a href="projet-classe.html" class="back-link">← Retour aux Ateliers Professionnels</a>
+        <p class="hero-kicker">Atelier Professionnel 8 • Java • En cours</p>
+        <h1>Application Personnel — M2L</h1>
+        <p class="section-intro">Évolution d'une application console de gestion des employés des ligues de la M2L. L'objectif est de transformer cet outil mono-utilisateur en une solution multi-utilisateurs connectée à une base de données, en conservant son architecture 3-tiers.</p>
+
+<ul class="tags-list" style="margin-bottom: 1.75rem;">
+          <li>Java</li>
+          <li>HTML / CSS</li>
+          <li>Base de données / MCD</li>
+          <li>GitHub</li>
+        </ul>
+
+        <!-- LES 2 LIENS EXTERNES DEMANDÉS PAR LA CONSIGNE -->
+        <div class="livrables-bar">
+          <a href="https://github.com/rcjoestar" target="_blank" class="editorial-btn" style="margin-top: 0;">Code source sur GitHub ↗</a>
+          <a href="https://github.com/rcjoestar" target="_blank" class="editorial-btn" style="margin-top: 0;">Documentation détaillée ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. RESSOURCES FOURNIES VS TRAVAIL À RÉALISER -->
+    <section class="section">
       <div class="section-inner">
-        <a href="projet-classe.html" class="back-link"> ← Retour aux Ateliers Professionnels</a>
-        <p class="hero-kicker"> Atelier Professionnel 8 • En cours</p>
-        <h1> Personnel </h1>
-        <p class="section-intro"> # </p>
+        <h2>Contexte & Mission</h2>
+        <div class="life-grid" style="margin-top: 1.5rem;">
+          
+          <div class="life-item">
+            <h3>Ressources fournies</h3>
+            <p>Dépôt GitHub du code source existant, documentation technique (Javadoc) et bibliothèque de dialogue en ligne de commande.</p>
+          </div>
 
+          <div class="life-item">
+            <h3>Ce que nous devons faire</h3>
+            <p>Rendre l'application multi-utilisateurs via une base de données et implémenter trois profils d'accès (employé en lecture seule, administrateur de ligue, super-administrateur) tout en conservant l'architecture 3-tiers.</p>
+          </div>
 
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. AVANCEMENT (ITÉRATIONS 1 & 2) -->
+    <section class="section">
+      <div class="section-inner">
+        <h2>Avancement réalisé (Itérations 1 & 2)</h2>
+        <ul class="editorial-list" style="margin-top: 1.25rem;">
+          <li><strong>Itération 1 :</strong> Déblocage de l'accès root pour exécuter l'application existante et création de l'arbre heuristique complet des menus affichés en ligne de commande (chaque option représentée par un nœud et chaque imbrication par une arête, versionné sur GitHub).</li>
+          <li><strong>Itération 2 :</strong> Mise à jour de l'arbre heuristique en fonction des nouvelles consignes afin d'y intégrer le changement d'administrateur d'une ligue depuis le dialogue console ainsi que la saisie des dates des employés (avec gestion des erreurs de saisie).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. VISUELS : SCHÉMAS & MCD -->
+    <section class="section">
+      <div class="section-inner">
+        <h2>Schémas & Modélisation</h2>
+        <p class="section-intro">Cartographie de la navigation console et modélisation des données :</p>
+
+        <div class="projects-grid">
+          <!-- Carte 1 : Arbre heuristique -->
+          <article class="card">
+            <span class="card-tag">Itérations 1 & 2</span>
+            <h3>Arbre heuristique des menus</h3>
+            <p>Arborescence mise à jour intégrant la modification de l'administrateur d'une ligue et la saisie contrôlée des dates d'arrivée et de départ.</p>
+            <img src="arbre_menus_personnel.png" alt="Arbre heuristique des menus" style="width: 100%; border-radius: 6px; border: 1px solid var(--border); margin-top: 0.5rem;">
+          </article>
+
+          <!-- Carte 2 : MCD -->
+          <article class="card">
+            <span class="card-tag">Base de données</span>
+            <h3>Modèle Conceptuel de Données (MCD)</h3>
+            <p>Structuration des entités (Employé, Ligue, Rôle) pour préparer le passage en multi-utilisateurs.</p>
+           <img src="MCD_personnel.png" alt="Modèle Conceptuel de Données" style="width: 100%; border-radius: 6px; border: 1px solid var(--border); margin-top: 0.5rem;">
+          </article>
+        </div>
+      </div>
+    </section>
 </main>
 
 <footer class="site-footer">
