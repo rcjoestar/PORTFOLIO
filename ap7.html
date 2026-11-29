@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AP7 — Park Ligues — Reine-Célina Amboulou</title>
+  <link rel="icon" type="image/x-icon" href="https://icons.veryicon.com/png/o/business/bss-business-support-system/an-crown-26.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+
+<body>
+
+  <!-- BARRE DE NAVIGATION COLLANTE -->
+  <nav class="sticky-nav" aria-label="Navigation principale">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-brand">Reine-Célina</a>
+      <div class="nav-links">
+        <a href="index.html#apropos">À propos</a>
+        <a href="index.html#projets">Projets</a>
+        <a href="index.html#vie">Ma vie</a>
+        <a href="index.html#veille">Veille</a>
+        <a href="index.html#e5">Épreuve E5</a>
+        <a href="parcours.html" class="nav-cv">Parcours</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- EN-TÊTE & LIENS RAPIDES -->
+    <section class="page-header">
+      <div class="section-inner">
+        <a href="projet-classe.html" class="back-link">← Retour aux Ateliers Professionnels</a>
+        <p class="hero-kicker">Atelier Professionnel 7 • En cours</p>
+        <h1>Park Ligues</h1>
+        <p class="section-intro">Application web réalisée en groupe (Reine-Célina, Mélissa, Siliana) pour gérer la réservation des 48 places de parking des ligues en temps réel, avec attribution automatique et liste d'attente.</p>
+        
+        <ul class="tags-list" style="margin-bottom: 1.75rem;">
+          <li>HTML / CSS</li>
+          <li>MySQL</li>
+          <li>GitHub</li>
+          <li>VS Code</li>
+          <li>Canva</li>
+        </ul>
+
+        <!-- LES 4 LIVRABLES DEMANDÉS -->
+        <div class="livrables-bar">
+          <a href="#compte-rendu" class="editorial-btn" style="margin-top: 0;">Compte-rendu ↓</a>
+          <a href="https://github.com/rcjoestar" target="_blank" class="editorial-btn" style="margin-top: 0;">Code source GitHub ↗</a>
+          <a href="#docs" class="editorial-btn" style="margin-top: 0;">Documentations ↓</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. COMPTE-RENDU D'ACTIVITÉ -->
+    <section id="compte-rendu" class="section">
+      <div class="section-inner">
+        <h2>Compte-rendu d'activité</h2>
+        
+        <ul class="editorial-list" style="margin-bottom: 2rem;">
+          <li><strong>Mon rôle :</strong> Conception de l'architecture du site, plan des URLs (public, membre, admin) et rédaction de la documentation.</li>
+          <li><strong>Avancement actuel :</strong> Maquettes finalisées sur Canva, MCD de la base MySQL conçu, et début de l'intégration HTML/CSS sous VS Code via notre dépôt GitHub commun.</li>
+          <li><strong>Compétences BTS SIO :</strong> Travailler en mode projet, concevoir une solution applicative (SLAM) et gérer le patrimoine informatique (habilitations).</li>
+        </ul>
+
+        <!-- Extrait de travail -->
+        <div class="code-showcase" style="margin-top: 2rem;">
+          <h3>Plan des routes réalisé (URLs)</h3>
+          <pre><code>Public  : /connexion • /mdp-oublie
+Membre  : /membre • /membre/mon-compte • /membre/reservation/demander • /membre/file-attente • /membre/historique
+Admin   : /admin • /admin/gerer-membre • /admin/places • /admin/reservations • /admin/parametres</code></pre>
+        </div>
+
+        <!-- Aperçu des maquettes -->
+        <div class="projects-grid" style="margin-top: 2.5rem;">
+          <div class="card">
+            <span class="card-tag">Maquette • /connexion</span>
+            <h3>Page de connexion</h3>
+            <p>Authentification par identifiant professionnel (comptes créés par l'administrateur).</p>
+            <!-- <img src="ap7-connexion.png" alt="Connexion" style="width:100%; border-radius:6px; margin-top:0.5rem;"> -->
+          </div>
+
+          <div class="card">
+            <span class="card-tag">Maquette • /membre</span>
+            <h3>Tableau de bord</h3>
+            <p>Suivi de la place attribuée (ex. B-27), temps restant avant expiration et position en file d'attente.</p>
+            <!-- <img src="ap7-dashboard.png" alt="Tableau de bord" style="width:100%; border-radius:6px; margin-top:0.5rem;"> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DOCUMENTATIONS (UTILISATEUR & DÉVELOPPEUR) -->
+    <section id="docs" class="section">
+      <div class="section-inner">
+        <h2>Documentations</h2>
+        <div class="life-grid" style="margin-top: 1.5rem;">
+          <div class="life-item">
+            <h3>Documentation utilisateur</h3>
+            <p>Connexion avec compte ligue, réservation d'une place libre en un clic (durée fixe de 4h), libération anticipée ou placement automatique en file d'attente si le parking est complet.</p>
+          </div>
+          <div class="life-item">
+            <h3>Documentation développeur</h3>
+            <p>Architecture en 3 espaces (public, membre, admin), base de données relationnelle MySQL, développement collaboratif sur dépôt GitHub commun via VS Code.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2026 — Reine-Célina Amboulou</p>
+      <a href="projet-classe.html">Retour aux Ateliers Professionnels ↑</a>
+    </div>
+  </footer>
+
+</body>
+</html>
